@@ -6,6 +6,7 @@ export enum ReviewAction {
   REMOVE = 'REMOVE',
   CONFIRM_ALL = 'CONFIRM_ALL',
   IMPORT = 'IMPORT',
+  ASSIGN = 'ASSIGN',
   REASSIGN = 'REASSIGN',
   EXTEND = 'EXTEND',
   FORCE_SEND = 'FORCE_SEND',
