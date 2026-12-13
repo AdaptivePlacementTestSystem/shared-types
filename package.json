@@ -1,6 +1,6 @@
 {
   "name": "@apt/shared-types",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "description": "Enum, mã lỗi và kiểu nền dùng chung BE/FE (mô hình C, quyết định #122). DTO API sinh từ OpenAPI, không đặt ở đây.",
   "private": true,
   "main": "dist/index.js",
